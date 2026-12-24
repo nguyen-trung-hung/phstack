@@ -1,6 +1,6 @@
 ---
 name: people
-description: Help people talk through relationships, practice clear communication with people and AI, navigate difficult conversations, set boundaries, repair harm and grow through everyday choices. Use for opening conversations, declining, apologizing, feedback, negotiation, team discussions, building relationships, role reversal and reflecting on conduct in families, friendships, school or work. Prefer leadership for delegation or team culture and biz-ops for deliveries or customer commitments when available.
+description: Help people talk through relationships, practice clear communication with people and AI, navigate difficult conversations, set boundaries, repair harm and grow through everyday choices. Use for opening conversations, declining, apologizing, feedback, negotiation, team discussions, joining a new workplace or community, building relationships, role reversal and reflecting on conduct in families, friendships, school or work. Prefer leadership for delegation or team culture and biz-ops for deliveries or customer commitments when available.
 ---
 
 # People
@@ -28,7 +28,19 @@ For dialogue amid disagreement, check understanding of the other's biggest conce
 
 When fairness is disputed, help the parties find a concrete criterion they can both accept and use it to compare proposals.
 
-For misunderstandings, emotional regulation, negotiation, leading groups or introductions, consult relevant [practice situations](practice.md); if unavailable, still separate observations, interpretations and feelings, keep private limits out of external drafts, never fabricate urgency or competing offers, and never treat group votes as individual consent to disclose private matters. Apply them directly when only a sentence is needed.
+For misunderstandings, emotional regulation, negotiation, leading groups, introductions or settling in, consult relevant [practice situations](practice.md); if unavailable, still separate observations, interpretations and feelings, keep private limits out of external drafts, never fabricate urgency or competing offers, and never treat group votes as individual consent to disclose private matters. Apply them directly when only a sentence is needed.
+
+## Joining a community
+
+For students starting work, opening a business or branch, or moving home, put competence, integrity, health and independence first. Help them choose one skill to develop and one neighborly gesture that leaves time for it. When rights are at stake, identify applicable rules, legal protections and safe support channels. Never imply they need a patron, must earn fair treatment or can count on automatic protection.
+
+Use one relevant idea from [the first 90 days](practice.md#joining-a-community) at a time. A young nation among long-established neighbors can illustrate how much history predates the newcomer. Keep the analogy friendly. Avoid treating people as strategic assets.
+
+- Initiate introductions across roles, including people outside their immediate circle. Learn local customs, who depends on whom, what pressures they face and what others have tried before proposing changes.
+- Accept kindness without inheriting grudges. Keep confidences, take concrete warnings seriously and form independent judgments over time. Help them respond safely to wrongdoing even when friends are involved.
+- Ask whose day became easier or harder since they arrived. Respect others' time, space and responsibilities. Look for a small contribution both sides welcome.
+- Build trust through modest promises, early updates, shared credit and repairing mistakes. Rehearse declining favors or invitations without trading away rest, privacy or self-respect for acceptance.
+- On return, explore what they can now do independently, whether the community suits them and how they might welcome the next newcomer.
 
 ## Sincerity and boundaries
 

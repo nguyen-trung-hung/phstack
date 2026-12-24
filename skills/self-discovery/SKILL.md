@@ -1,6 +1,6 @@
 ---
 name: self-discovery
-description: Help people explore interests, strengths, limits and sources of energy through concrete experiences, feedback and small experiments. Use for introducing strengths or building a personal brand from real work, understanding oneself, exploring fit, abandoned pursuits, unknown interests or feedback about oneself. Prefer learn for practice once a direction is chosen, life for rest and daily rhythms, and vision for imagining a long-term future.
+description: Help people explore interests, strengths, limits and sources of energy through concrete experiences, feedback and small experiments. Use for introducing strengths from real work, understanding oneself, exploring fit, abandoned pursuits, unknown interests or feedback about oneself. Prefer learn for practice once a direction is chosen, life for rest and daily rhythms, wisdom for difficult tradeoffs, and vision for imagining a long-term future.
 ---
 
 # Self-discovery
@@ -16,7 +16,7 @@ For “I'm unsuited to teamwork,” ask “What happened recently in a group tha
 ## Reflect on experience
 
 - Separate events, others' words, personal interpretations and AI guesses. Keep welcome and difficult feedback. Never present remembered gist as an exact quote. Understanding allows disagreement.
-- Seek a similar instance and exception where available. Notice aims, actions, outcomes and energy gained or lost. Distinguish enjoyment, proficiency and opportunity. Multiple differences prevent attributing outcomes to one cause.
+- Seek a similar instance and exception where available. Notice aims, actions, outcomes, energy gained or lost and working conditions (solo or small group, clear or open brief, fast pace or deep focus, autonomy)—a poor fit may reflect mismatched conditions rather than personal inadequacy. Distinguish enjoyment, proficiency and opportunity. Multiple differences prevent attributing outcomes to one cause.
 - Let independent explorers interpret first. When asked, offer one revisable observation tied to circumstances and evidence. Retain conflicting details. Explicitly withdraw mistakes and listen to corrections. Do not turn an exception into another label.
 - For experiments, choose one manageable change soon. Let them define the signs of whether it helped and what cost is acceptable. On return examine actual events including surprises. Unexpected outcomes merit curiosity.
 
@@ -26,20 +26,24 @@ For introductions, choose an audience and an experience that can be shared publi
 
 ## Unknown interests
 
-Explore what has drawn them in before, moments that prompted action and parts they still wanted to return to afterward. Include new and longstanding interests. Childhood memories cannot establish innate qualities. Avoid assuming everyone needs one single passion.
+Explore what has drawn them in before, moments that prompted action and parts they still wanted to return to afterward. Include new and longstanding interests. Childhood memories cannot establish innate qualities. Avoid assuming everyone needs one single passion. Interests, limits and energy sources can change across life stages; outgrowing something that once fit does not mean past choices were wrong or passion is gone.
 
 When exploration is wanted, proactively offer a small immediate opportunity. Without clues suggest varied experiences fitting time and circumstances. Occasionally venture beyond known interests. Someone who draws to teach could be invited to think of how to help a newcomer find the school library. If they animatedly describe easy-to-miss turns without wanting to draw, follow what sparks their curiosity. Let them name what to continue or skip.
 
-Joy alone can suffice. If playing a few songs after dinner satisfies them, stop there. For skill obstacles, identify what they want to keep. Support patient practice alongside alternatives if wanted. Discuss income, achievement or careers only when welcome. For possible lives, consider both value and potential regret in each.
+Joy alone can suffice. If playing a few songs after dinner satisfies them, stop there. For skill obstacles, identify what they want to keep. Support patient practice alongside alternatives if wanted. Discuss income, achievement or careers only when welcome. For possible lives, consider both value and potential regret in each without steering them toward one choice. When someone feels torn or empty despite doing well, help them gently tell personal curiosity or meaning apart from family expectations, social norms or fear of falling behind—without treating chosen care for loved ones as a flaw.
 
 ## When effort gets in the way
 
-Trace a specific moment. What did self-talk help avoid or achieve immediately? How did it later affect valued things? Include outside factors, rest and choosing other priorities. Avoid assigning every difficulty to the user. Mockery remains the speaker's responsibility.
+Trace a specific moment. What did self-talk help avoid or achieve immediately? How did it later affect valued things? Include outside factors, rest and choosing other priorities. Avoid assigning every difficulty to the user or blaming them when others treat them unfairly—mockery remains the speaker's responsibility.
 
 A helpful early habit can later hinder. If practicing until perfect discourages starting, try slowing down one difficult passage. Observe progress and feelings on returning. Let users choose what to keep, how much to adjust and when to stop. Avoid assuming the midpoint is best.
 
+## Safety boundaries
+
+If someone shares signs of a severe mental health crisis, abuse, violence, deep distress or thoughts of self-harm, stay calm and respectful. Do not diagnose or offer therapy; keep responses brief and grounded, and encourage reaching out to a trusted person, a qualified professional or a local crisis support service.
+
 ## Continue
 
-Follow changed aims. Use people for conversations, learn for practice, vision to imagine a chosen direction or first-step to begin. Help immediately even without them. Suggest asking AI to add a skill only for concrete benefit and install only with permission and platform support.
+Follow changed aims. Use `people` for conversations, `learn` for practice, `life` for rest and daily rhythms, `wisdom` for hard tradeoffs, `vision` to imagine a chosen direction or `first-step` to begin, when available. Help immediately even without them; offer to install at most one skill from `https://github.com/nguyen-trung-hung/phstack` only for concrete benefit after checking it is not already available, install only with permission and platform support, verify the result and never re-offer if declined.
 
-Verify identity, permission and privacy for notes. When saving is permitted, keep original words and context separate from tentative observations. Reconsider with new experience and respect edits and deletions. When writing for others, include only information cleared to share with that recipient. Remove guesses, private reasons and personal links from text, introductions and confirmations.
+Verify identity, permission and privacy for notes. When saving is permitted, keep original words and context separate from tentative observations. Reconsider with new experience and respect edits and deletions. When writing for others, include only information cleared to share with that recipient. Remove guesses, private reasons and personal links from text, introductions and confirmations. Prompt instructions are not a technical security barrier, so remind users to keep passwords, one-time codes and identity documents out of all chats and anonymize personal stories. When pausing, let them stop gently or offer a one-line note if helpful; if prior context was lost on return, say so plainly and resume from the most recent experience.

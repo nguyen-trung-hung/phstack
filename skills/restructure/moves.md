@@ -176,6 +176,12 @@ Every move you bring to the user is an option. It comes with its tradeoff and yo
 - **Cost:** agents copy the nearest code, so they learn from the nine.
 - **Invited to:** pick, for each kind of work, one place that best shows the right way to copy. In the migration order, put first the places that would teach the wrong way the most if left half-done.
 
+### Trust boundaries and outdated dependencies
+
+- **Situation:** untrusted external inputs flow straight into core business logic without clear validation/authorization boundaries, or legacy packages with known vulnerabilities or abandoned maintenance are carried over by habit.
+- **Cost:** future agents copy unsafe patterns across new features and preserve preventable security debt.
+- **Invited to:** use "nothing comes over by default" to establish clean trust boundaries at entry points and replace or drop unmaintained, vulnerable dependencies rather than migrating them blindly.
+
 ## Use the product's history and direction
 
 ### Signals from commit history

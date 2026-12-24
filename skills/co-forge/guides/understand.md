@@ -8,6 +8,8 @@ Widen the investigation where evidence conflicts, a shared dependency could affe
 
 For example, to rename a button, check where its label is used. If the same text also identifies an action in saved workflows, inspect how those workflows resolve the action before recommending the change.
 
+Use the owner's business terms consistently across specs and code, following one word per meaning. If one term carries two different meanings (such as "order" for both a draft cart and a paid invoice), flag it and settle distinct names before building; as domain terms grow, keep a brief business-only glossary (such as `GLOSSARY.md`) so later agents do not edit the wrong concept.
+
 ## Choose an approach that fits the owner
 
 When comparing designs, weigh the customer experience, the business outcome and the technical risk in the same scenario. Compare the likely harm and cost of recovery with the friction and business cost of the safeguard itself. A small inconvenience on every use can outweigh a rare, recoverable failure. Recommend accepting a limited risk when justified, with a way to detect and correct it. Preserve mandatory safeguards.
@@ -19,6 +21,8 @@ Before recommending new software, check whether changing the workflow, configuri
 Use the owner's current words and relevant past decisions to identify where speed matters and where extra care is valuable. Treat inferred preferences as tentative and specific to this decision. Preserve mandatory requirements. Recommend one approach and explain what extra effort would buy. Ask about a concrete trade-off only if the answer could change the recommendation.
 
 For example, the same owner may want an existing export for a one-off internal report and carefully checked, consistent formatting for a client report. If only the client summary needs polish, reuse the export and refine just that summary.
+
+For major architecture or product choices that are costly to reverse, encourage the owner to seek a second opinion from another model or advisor of their choice, pointing to the exact decision, options, evidence and trade-offs needed (without sending project material yourself). When feedback returns, address it point by point against repository evidence and record what changed.
 
 ## When to build
 
@@ -37,6 +41,8 @@ Defer costly, low-impact cases that are easy to recover from. Skip owner prompts
 ## Identify non-functional requirements
 
 Start with a real task and the consequence of falling short. Check the current system, usage, constraints and existing evidence for quality needs the owner may have left implicit. Focus on what could change a decision. Separate observations from assumptions. For future needs, flag choices that would remain hard to undo even with fast code changes.
+
+When a change touches authentication or authorization, sensitive data, payments, public inputs, or external integrations and new packages, involve AppSec early (or run a focused AppSec check on a 1–2 agent team) before locking the design. Identify the assets to protect, trust boundaries and the most credible abuse or misuse cases so security is built into the approach rather than discovered only at release.
 
 ## Agree on what matters
 

@@ -36,9 +36,15 @@ Consider merging tasks when coordination costs outweigh the benefit of separate 
 
 Plan and verify progress through end-to-end user flows. Settle the boundaries that are costly to change early, including who owns each kind of data and which rules must stay consistent. Let real use of the flows guide detailed module design. Assign work independently of these boundaries.
 
-During each change, check existing modules before duplicating behavior. Share a rule when it must change consistently across flows. Test the shared interface and the affected flows. If similar code may evolve differently, weigh the cost of divergence against designing and maintaining a shared interface. For example, sales and returns may share stock accounting while keeping different eligibility rules.
+During each change, check existing modules before duplicating behavior—recognizing same-nature code by what it does rather than only its name. Share a rule when it must change consistently across flows, and when consolidating callers onto a shared module, check that real edge cases and past bug fixes from each caller are still handled (or genuinely ruled out) and tested. If similar code may evolve differently, weigh the cost of divergence against designing and maintaining a shared interface. For example, sales and returns may share stock accounting while keeping different eligibility rules.
 
-Address local duplication within scope. Surface recurring obstacles and broader structural issues for [periodic review](codebase-review.md). Handle immediate correctness risks as they arise.
+Keep the codebase easy for future AI coding agents to navigate and change safely:
+
+- Favor sound design principles over one-off shortcuts, and make the right pattern easiest to find—use clear names, concise entry notes on major areas (what it owns, what it does not, and where to add new work) and one canonical example to copy rather than leaving mixed old and new styles that teach later agents the wrong pattern.
+- Keep business parameters in clear policy/config locations instead of scattering hard-coded numbers, avoid central choke-point files that cause parallel agents to collide, and prefer search-findable wiring over hidden runtime string dispatch (noting any unavoidable indirection right next to the target).
+- Treat places where you got lost while reading the code as direct evidence for future agents: note them alongside recurring obstacles for [periodic codebase review](codebase-review.md).
+
+Address local duplication within scope, surface broader structural issues for [periodic review](codebase-review.md), and handle immediate correctness risks as they arise.
 
 ## Integrate a working shared module early
 
@@ -48,7 +54,9 @@ Connect the dependent flows as soon as the operation works. Use synthetic data i
 
 ## Build and learn
 
-Check the starting behavior. For a bug, reproduce it when practical. Connect the necessary parts early and keep a working trial available when useful. Use synthetic data and isolate side effects. Preserve a way back to the last working state.
+Check the starting behavior. For a bug, reproduce it when practical. Connect the necessary parts early and keep a working trial available when useful. Use synthetic data and isolate side effects. Preserve a way back to the last working state. Keep changes scoped and avoid mixing unrelated broad refactors into feature or bug-fix work. Propose unplanned refactors or optimizations to the owner for confirmation rather than slipping them into feature work; for any approved optimization, follow [before/after benchmarking](codebase-review.md#propose-and-verify-refactoring-or-optimization) and revert if measured gains do not justify added complexity. For database schema or data migrations, check backward compatibility, prepare a rollback or forward-recovery path, and rehearse on representative sample data before applying to live environments.
+
+Build security in by default during implementation: enforce authentication and authorization on every sensitive action, validate and sanitize untrusted inputs against injection or XSS, keep secrets in environment variables rather than hardcoded values or logs, and vet necessity and trustworthiness before adding third-party packages.
 
 When results contradict a prediction, trace the discrepancy. Return to [Understand](understand.md) if the mechanism is unclear or [Requirements](requirements.md) if the intended outcome is in doubt.
 
@@ -65,6 +73,8 @@ Pause an unproductive approach. Identify what is known, what was ruled out and w
 ## Check your own work
 
 Before handing off, each contributor checks their changes against the assigned outcome. Compare expected and observed behavior. Choose checks proportionate to the consequences of an error. Fix issues within scope and recheck. Report the result, supporting evidence and any remaining uncertainty briefly.
+
+Leave the workspace clean: remove temporary artifacts you created for this task once they are no longer needed for verification or review—such as scratch files, debug scripts, temporary branches or worktrees, trial Docker images or containers, and throwaway packages—using targeted removal rather than broad wipe commands. If a temporary item must stay until QC, owner testing or later cleanup (or you lack permission or session capacity to remove it), record what it is, where it lives and when it can be removed in the [handoff](continuity.md#leave-a-useful-checkpoint) so another agent can finish cleaning up. Note unrelated leftover clutter for [periodic housekeeping](asset-lifecycle.md#periodic-housekeeping) instead of mixing it into the current change.
 
 ## Choose review depth
 
@@ -108,7 +118,21 @@ Before consulting the implementation or its tests, derive scenarios and expected
 
 Then compare these scenarios with existing evidence. Reuse reliable results that cover the relevant version, conditions and expected behavior. Check gaps through the interface or API. Repeat a check when the evidence is doubtful or the risk warrants independent confirmation. State which results you reused and what you verified yourself.
 
+Once those requirement-driven scenarios are set, QC may also inspect the implementation, data schemas, shared state, permissions, events and module boundaries (whitebox review) to uncover hidden edge branches and cross-feature interactions that feature-scoped checks missed—keeping implementers focused on their assigned scope rather than checking the whole app on every change. Exercise cross-feature checks against real internal modules and state (mocking only external boundaries such as payment gateways or email), and report any defects with reproducible steps, evidence and affected flows back to the implementer.
+
 QC can challenge an agreed requirement even when the product passes it. Report conformance separately from the concern. Show the situation, who is affected, what could go wrong and a practical alternative or check. Bring material conflicts back to [Requirements](requirements.md) for a decision. Keep the agreed criteria intact until an authorized change, then update the affected scenarios.
+
+### Run periodic full-app QC sweeps
+
+Rapid feature delivery often accumulates cross-feature bugs that local feature tests miss. Agree with the owner on a recurring cadence or trigger—such as a calendar interval, a burst of consecutive new features, or before a milestone or release—and keep the next trigger in the project handoff. Because a full-app sweep consumes time and AI budget, propose the scope and estimated cost for owner confirmation when due rather than launching it automatically.
+
+During an approved sweep, run the full test suite against real internal state, pair whitebox inspection of recently changed shared state or contracts with mixed end-to-end user journeys that combine old and new features on synthetic data, and report defects back through the defect loop. Turn severe or escaped cross-feature defects into durable regression tests. On a 1–2 agent team, run the sweep as a dedicated pass (or assign an independent QC session within budget) and state plainly if independent QC was unavailable. Update the next trigger once complete.
+
+### Verify security independently (AppSec)
+
+For changes touching authentication, authorization, sensitive user data, payments, public endpoints or external integrations, verify security with the same independence as QC. Before reading the implementation, derive credible abuse and privilege-escalation scenarios from the requirements and trust boundaries—such as cross-user data access (IDOR), bypassed permission checks, injection, or secrets and private details leaking through logs or error messages.
+
+Test only in isolated test environments with synthetic data; never run destructive or intrusive security probes against production. When AppSec blocks a release for a mandatory security violation, provide reproducible evidence, affected scope and concrete impact. After a fix, re-verify both the patched path and sibling flows that could share the same flaw. On a 1–2 agent team where no separate AppSec reviewer is available, run this pass explicitly and report the gap honestly before release.
 
 ## Close the loop on a defect
 

@@ -27,8 +27,8 @@ When project documentation changes are authorized, update the existing handoff a
 
 When planning or resuming work, check relevant backlog triggers and due [post-release outcomes](user-feedback.md#check-value-after-release) against current evidence. Reassess items that are due or affected by changed goals, constraints or resources. If an item still warrants deferral, refresh its rationale and next trigger in the backlog. Link only time-sensitive or decision-relevant items in the handoff.
 
-Check any agreed [codebase review](codebase-review.md) date or milestone in the project handoff. Carry the next trigger forward until addressed.
+Check any agreed [codebase review](codebase-review.md), [periodic housekeeping](asset-lifecycle.md#periodic-housekeeping) or [full-app QC sweep](build.md#run-periodic-full-app-qc-sweeps) date or milestone in the project handoff, and carry the next trigger forward until addressed.
 
-Keep the active summary short. Record the current goal, latest decisions and their sources, results with evidence, open ideas and the next checkable step. Include pending external effects if any. Replace superseded guidance in the active summary while preserving project history. Skip unchanged details, secrets, personal profiles and live quota readings.
+Keep the active summary short. Record the current goal, latest decisions and their sources, results with evidence, open ideas and the next checkable step. Include pending external effects and any pending cleanup items (temporary files, branches, containers or other task artifacts left for a later agent to remove, with location and condition) if any. Replace superseded guidance in the active summary while preserving project history. Skip unchanged details, secrets, personal profiles and live quota readings.
 
 Example: the owner first chooses email reminders, mentions SMS as a possibility, then switches to in-app reminders only for the prototype. Resume with in-app reminders as the current scope. Leave SMS undecided. If email code already exists, flag that difference before proposing changes.

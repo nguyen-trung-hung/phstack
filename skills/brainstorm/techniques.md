@@ -15,7 +15,7 @@ The core workflow works with one agent and the user. When an independent perspec
 
 - **A branch was set aside.** Ask what detail the user would miss. Try carrying that detail into the promising idea if it fits, and link back to its original branch.
 - **A qualification may be missing.** Ask a fresh reader to recount the distilled idea in their own words from the branch record. Compare the retelling with the raw turns. Recover qualifiers that were lost. Without a reader, check each consequential claim against those turns directly.
-- **The main root depends on a doubtful interpretation.** Give an advisor the user's original wording, subsequent corrections, your proposed reading, and a specific question about what the record supports. If the words settle the matter, correct the distillation. If the choice depends on the user's preference, bring that specific choice back to them.
+- **The main root depends on a doubtful interpretation.** Give an advisor the user's original wording, subsequent corrections, your proposed reading, and a specific question about what the record supports. If the words settle the matter, correct the distillation. If the choice depends on the user's preference, bring that specific choice back to them. Without an advisor, re-read the exact raw turns yourself and flag any ambiguity for the user.
 
 ## Challenge
 
@@ -26,4 +26,4 @@ Choose a move that fits the user's request. Skip the debate if a single check se
 - **Close the discussion.** Say what each side established, which claim changed and what evidence could settle any remaining disagreement. Give more weight to stronger evidence. Correct your own assessment when warranted. Let the user choose whether to revise the proposal, test it or return to generating ideas.
 
 - **Several fixes share an assumption.** Write the assumption in a sentence and find an observation that would differ if it were false. When two goals appear to conflict, locate the step where they conflict and try changing that step so both can be served.
-- **A consequential idea still has competing readings of its implications.** Give independent readers the same concrete situation and ask where the idea would fail. Bring back a counterexample that could change the user's decision, even if only one reader found it. Stop when the user has enough to keep, revise, or defer the idea.
+- **A consequential idea still has competing readings of its implications.** Give independent readers the same concrete situation and ask where the idea would fail. Bring back a counterexample that could change the user's decision, even if only one reader found it. Without independent readers, stress-test the concrete situation yourself from two opposing failure angles. Stop when the user has enough to keep, revise, or defer the idea.

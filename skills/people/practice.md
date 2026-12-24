@@ -16,6 +16,8 @@ Use a reply that missed the point. Let the learner identify the first mismatch a
 
 Clarify interests behind initial demands. Separate stated needs from guesses requiring confirmation. Find the best feasible alternative to a negotiated agreement (BATNA), then define acceptable limits by time, effort, authority and values. Keep private limits out of external drafts.
 
+When people disagree about fairness, compare proposals against a criterion both can accept. For weekend shifts, consider total hours, workload and who covered recent evenings. Ask which of those should guide the decision and apply the chosen criterion consistently. If the criteria lead to different choices, name the tradeoff and leave the decision with the people involved.
+
 When one person repeatedly gives ground while the other ignores agreed limits, describe the pattern without guessing motives. If they want to continue, suggest a concrete reciprocal commitment before any further concession. Leave them free to pause or decline.
 
 Trade conditions valued differently. Does a colleague need a whole shift off or one hour? Both might voluntarily exchange an hour for preparation work. Compare the package with walking away. Help decline clearly if no overlap exists. Never fabricate competing offers or urgency. Separate pending proposals from confirmed commitments.

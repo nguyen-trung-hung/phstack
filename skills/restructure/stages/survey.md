@@ -1,10 +1,10 @@
 # Stage: survey
 
-Understand the product well enough to say whether it needs a restructure, and if so, how the consulting will be organised. This stage can span several sessions. Update `Status` at the end of each one.
+In a formal engagement, understand the product well enough to say whether it needs a restructure, and if so, how the consulting will be organised. This stage can span several sessions. Update `Status` at the end of each one. For an advice-only request, use the read-only assessment in `SKILL.md` and report the findings in chat.
 
 ## 1. Set up the restructure repository
 
-If no record exists yet, ask the user where to create the restructure repository. Create it as a new, separate repository, not a branch or worktree of the original. Add `restructure/RECORD.md` with a `Status` block set to `Stage: survey`.
+Once the user has chosen to start a formal engagement, if no record exists yet, ask where to create the restructure repository. Create it as a new, separate repository, not a branch or worktree of the original. Add `restructure/RECORD.md` with a `Status` block set to `Stage: survey`.
 
 Add an empty `GLOSSARY.md` at its root, in the format described in `SKILL.md`.
 
@@ -12,7 +12,7 @@ At this point the repository holds only the record and the glossary. The origina
 
 ## 2. Learn the product
 
-Read the original repository at the recorded baseline: code, docs and commit history. Do not run the app or game. Build an understanding of:
+Read the original repository at the recorded baseline: code, docs and commit history. Do not run the app or game by default; if runtime-only wiring cannot be verified by reading, ask the user before running a short check. Build an understanding of:
 
 - **Purpose:** what the product is for and who uses it.
 - **Business functions:** what it does for its users, in the team's own terms.
@@ -51,7 +51,7 @@ Continue until the points you were unsure of are settled, or the user says it is
 Using what you have read, judge whether the current structure is good enough. Present your judgement to the user with reasons drawn from the survey.
 
 - **Good enough:** recommend a traditional refactor. If the user agrees, write the refactor report described below. The engagement ends there.
-- **Needs restructuring:** say what makes it so, and continue with step 6.
+- **Needs restructuring:** say what makes it so, and continue with step 6. If real infrastructure constraints (such as a tightly coupled monorepo, complex CI/CD or continuous daily shipping) make a separate restructure repository impractical, state that tradeoff plainly so the user can choose an incremental in-place strangler path (via a traditional refactor with strict zone boundaries and `co-forge`) instead of forcing a separate repository.
 
 This is the largest and least reversible decision of the engagement. Encourage the user to get a second opinion before deciding, as described in `SKILL.md`.
 

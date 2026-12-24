@@ -20,6 +20,16 @@ At existing retrospectives, apply the same standard to established practices as 
 
 When evidence supports a change, consider simplifying, narrowing, replacing or retiring the practice. Identify what must still be protected and how to tell whether the change helps. Keep mandatory constraints in force and follow the same approval and [recovery process](asset-lifecycle.md) for removals. After a change, check the next comparable work for regressions.
 
+## Evolve as models, tools and practices change
+
+Do not wait only for formal retrospectives or complaints. Re-evaluate the owner's Co-Forge setup at natural inflection points: when upgrading or switching primary AI models or coding tools, after a major milestone, on an agreed review cadence, or when a new recurring model failure mode or friction appears.
+
+Evolve in both directions to keep the workflow sharp rather than bloated:
+
+- **Prune when models improve:** Identify extra hand-holding, granular task splits or workaround rules originally added for older model weaknesses. Within owner-approved scope, trial relaxing or removing one low-risk workaround on a real task to confirm the newer model handles it reliably before proposing retirement—while keeping mandatory safety, security and authorization guardrails intact.
+- **Counter new model traps lightly:** When current models or tools exhibit a recurring new failure mode (such as over-mocking, silent scope drift or brittle shortcuts), prefer a concrete automated check or harness over long prose instructions; if a rule is needed, keep it minimal and note the failure mode it guards against so it can be pruned once models outgrow it.
+- **Adopt new industry practices selectively:** When emerging AI-engineering practices appear promising (and external lookup is permitted when relevant), evaluate only what addresses a real bottleneck in this project. Trial it on one small, isolated case with comparable evidence before proposing adoption rather than chasing hype.
+
 ## Ask for a decision
 
 When the evidence supports a worthwhile change, the secretary presents it at a natural pause in the owner's language. State what happened, what was checked, the proposed change and its exact scope. Explain the expected gain over keeping current practice, downside, remaining uncertainty or disagreement, how to verify success and how to undo it. Ask whether to apply that change. Keep supporting details available on request.

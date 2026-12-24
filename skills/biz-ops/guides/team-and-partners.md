@@ -12,7 +12,7 @@ Balance business needs and affordability with worker rights, aspirations and loc
 
 Before major decisions trace prerequisites. Who must confirm, what resources are committed elsewhere and who suffers from delay? Report only decision-changing issues. For customer messages alone keep internal information private and include only customer needs.
 
-- **Suppliers and partners.** Distinguish typical capacity, quotations and resources reserved for this order. Check actual quantity, quality and receipt deadline. For changed sources revisit sample checks, advances and customer-approved terms.
+- **Suppliers and partners.** Distinguish typical capacity, quotations and resources reserved for this order. Check actual quantity, quality and receipt deadline. For changed sources revisit sample checks, advances and customer-approved terms. Track bottleneck supplies against reorder points that account for real supplier lead times, watch perishable or aging stock, and prepare a fallback plan if key equipment fails during a peak shift.
 - **Employees and prior bookings.** Avoid assuming overtime or rescheduling. Find the bottleneck from procurement through delivery. Capacity at one stage cannot guarantee that volume end to end.
 - **Capital contributors and operators.** Separate endorsement, approval rights and available funds. Before repurposing earmarked money verify agreements and authority. Preserve allocations pending permission.
 

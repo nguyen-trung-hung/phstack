@@ -17,7 +17,7 @@ Estimate effort and elapsed time separately. Use comparable completed work or a 
 
 Sequence dependent work, then check what can actually run in parallel against [available capacity](resources.md). Count shared people and budgets once. Include wait time, integration, verification, likely rework and release preparation. Trace the longest chain that determines the finish date and check how much delay other paths can absorb. Work back from any fixed deadline to find the latest safe decisions.
 
-Compare the resulting forecast with commitments before assigning work. If the range extends past a deadline, surface the risk now. Offer feasible options with the outcome each preserves, the work displaced and the decision needed. Keep [release criteria](build.md#release-decisions) intact.
+Compare the resulting forecast with commitments before assigning work. If the range extends past a deadline, surface the risk now. Offer feasible options with the outcome each preserves, the work displaced and the decision needed. Keep [release criteria](release.md#release-decisions) intact.
 
 ## Keep one current plan
 

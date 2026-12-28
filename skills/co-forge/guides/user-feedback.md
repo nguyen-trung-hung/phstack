@@ -28,9 +28,9 @@ Keep participant actions, their explanations and the team's hypotheses distinct.
 
 Check whether participants actually encountered the promised benefit. If a setup failure, coaching or a missing interaction distorted the trial, keep what the trial did reveal, name what remains untested and change the method. When a fair trial contradicts the assumption, report that evidence before proposing another test. Explain any changed conditions that limit comparison.
 
-Recommend what to keep, change or investigate based on impact and the owner's goal. Connect findings to existing work before adding backlog items. Bring changed needs to [Requirements](requirements.md) and confirmed defects to [Build](build.md#close-the-loop-on-a-defect). After an improvement, repeat the relevant task and compare the result with the original difficulty.
+Recommend what to keep, change or investigate based on impact and the owner's goal. Connect findings to existing work before adding backlog items. Bring changed needs to [Requirements](requirements.md) and confirmed defects to [Build](quality.md#close-the-loop-on-a-defect). After an improvement, repeat the relevant task and compare the result with the original difficulty.
 
-When customer behavior or operational feedback exposes a problem with an approved design, bring the evidence to the owner using [design verification](build.md#verify-the-approved-design), even after release.
+When customer behavior or operational feedback exposes a problem with an approved design, bring the evidence to the owner using [design verification](review.md#verify-the-approved-design), even after release.
 
 ## Check value after release
 

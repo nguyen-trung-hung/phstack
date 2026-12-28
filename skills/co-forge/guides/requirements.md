@@ -78,7 +78,7 @@ A breakthrough can come from combining familiar parts in a new way. Explore alte
 
 ## Preserve the approved design
 
-When the owner combines alternatives, assemble one shared mockup and resolve any open choices before treating the combination as approved. Within documentation permissions, retain the exact approved version or a stable reference to it, its scope, and any details the owner singled out and why. Give implementers and QC the same reference. If it is missing, flag the gap before claiming a match. Follow [design verification](build.md#verify-the-approved-design) when evidence challenges an approved choice.
+When the owner combines alternatives, assemble one shared mockup and resolve any open choices before treating the combination as approved. Within documentation permissions, retain the exact approved version or a stable reference to it, its scope, and any details the owner singled out and why. Give implementers and QC the same reference. If it is missing, flag the gap before claiming a match. Follow [design verification](review.md#verify-the-approved-design) when evidence challenges an approved choice.
 
 ## Build on the owner's proposal
 

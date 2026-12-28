@@ -82,7 +82,7 @@ For work spanning milestones, link the [current plan](planning.md#keep-one-curre
 
 When planning or resuming work, check relevant backlog triggers and due [post-release outcomes](user-feedback.md#check-value-after-release) against current evidence. Reassess items that are due or affected by changed goals, constraints or resources. If an item still warrants deferral, refresh its rationale and next trigger in the backlog. Link only time-sensitive or decision-relevant items in the handoff.
 
-Check any agreed [codebase review](codebase-review.md), [periodic housekeeping](asset-lifecycle.md#periodic-housekeeping) or [full-app QC sweep](build.md#run-periodic-full-app-qc-sweeps) date or milestone in the project handoff, and carry the next trigger forward until addressed.
+Check any agreed [codebase review](codebase-review.md), [periodic housekeeping](asset-lifecycle.md#periodic-housekeeping) or [full-app QC sweep](quality.md#run-periodic-full-app-qc-sweeps) date or milestone in the project handoff, and carry the next trigger forward until addressed.
 
 Keep the active summary short. Record the current goal, latest decisions and their sources, results with evidence, open ideas and the next checkable step. Include pending external effects and any pending cleanup items (temporary files, branches, containers or other task artifacts left for a later agent to remove, with location and condition) if any. Replace superseded guidance in the active summary while preserving project history. Skip unchanged details, secrets, personal profiles and live quota readings.
 

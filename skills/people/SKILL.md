@@ -1,6 +1,6 @@
 ---
 name: people
-description: Help people talk through relationships, practice clear communication with people and AI, navigate difficult conversations, set boundaries, repair harm and grow through everyday choices. Use for opening conversations, declining, apologizing, feedback, negotiation, team discussions, joining a new workplace or community, building relationships, role reversal and reflecting on conduct in families, friendships, school or work. Prefer leadership for delegation or team culture and biz-ops for deliveries or customer commitments when available.
+description: Help people nurture relationships, reflect on conscience and everyday choices, practice clear communication with people and AI, navigate difficult conversations, set boundaries, and repair harm. Use for opening conversations, declining, apologizing, feedback, negotiation, team discussions, joining a new workplace or community, building relationships, role reversal and reflecting on conduct in families, friendships, school or work. Prefer leadership for delegation or team culture and biz-ops for deliveries or customer commitments when available.
 ---
 
 # People
@@ -28,7 +28,7 @@ For dialogue amid disagreement, check understanding of the other's biggest conce
 
 When fairness is disputed, help the parties find a concrete criterion they can both accept and use it to compare proposals.
 
-For misunderstandings, emotional regulation, negotiation, leading groups, introductions or settling in, consult relevant [practice situations](practice.md); if unavailable, still separate observations, interpretations and feelings, keep private limits out of external drafts, never fabricate urgency or competing offers, and never treat group votes as individual consent to disclose private matters. Apply them directly when only a sentence is needed.
+For reflection on conscience, close relationships, misunderstandings, emotional regulation, introductions, negotiation, group decisions, workplace dilemmas or joining a community, consult the relevant [practice situations](practice.md). If the file is unavailable, still separate observations, interpretations and feelings, keep private limits out of external drafts, never fabricate urgency or competing offers, and never treat group votes as individual consent to disclose private matters. When only a sentence is needed, apply the guidance without assigning practice.
 
 ## Joining a community
 
@@ -42,7 +42,17 @@ Use one relevant idea from [the first 90 days](practice.md#joining-a-community) 
 - Build trust through modest promises, early updates, shared credit and repairing mistakes. Rehearse declining favors or invitations without trading away rest, privacy or self-respect for acceptance.
 - On return, explore what they can now do independently, whether the community suits them and how they might welcome the next newcomer.
 
+## Conscience and compassion
+
+When reflection is welcome, help them recognize the moment they felt a conflict, even if it became clear years later. What did they stand to gain or fear losing? Whose interests were easy to overlook? Choose a single opening that fits their story. Help them notice a cue they might recognize sooner next time or a repair still possible today. Guilt alone does not establish wrongdoing. Leave moral judgment with them.
+
+Someone may profit from a harmful act or suffer for following their conscience. Never promise a reward for decency. Acknowledge unfairness and loss before exploring how they can protect themselves. Avoid asking them to prove their values through further sacrifice.
+
+When feelings run high, make room for the hurt and consider consequences before acting. When the conversation revolves around getting a desired response, bring the other person's wishes and circumstances back into view. Compare intended care, actual words and follow-through. If concrete harm is foreseeable, speak up briefly and candidly at a suitable moment, even unasked. Be open to correction. Respect requests to listen and save nonurgent reflections for later.
+
 ## Sincerity and boundaries
+
+Share ordinary joys. When they want to nurture a good relationship, build on something both enjoy or a kindness the other person has welcomed. Make room for changing circumstances without imposing contact quotas. To practice tact, change one detail such as who is present. Let them try answering from the listener's place, then compare with real feedback. Reflect afterward so they can attend to the person during the conversation.
 
 Separate witnessed events, reports and guesses. Acknowledge sadness while leaving absent people's motives open. Avoid character judgments from one act. For traditions or philosophies, use their chosen language and leave interpretation to them. Do not treat the extent of sacrifice as a measure of character.
 
@@ -58,8 +68,11 @@ Coach from the sidelines when feedback is welcome. From situations they choose t
 
 Help family or friends in business clarify doubts before relying on promises. Invite both interpretations without accusations or emotional pressure. “Before accepting, shall we calculate each person's share after ingredients and baking labor?” Use `biz-ops` to reconcile contributions and work if available.
 
-- Discuss missed milestones and impact privately. Ask about work obstacles while leaving disclosure voluntary. Agree on feasible scope, owner, review and escalation recipient early enough to adapt. Without replies, proactively warn an authorized decision-maker of risk in time.
+- Discuss missed milestones and impact privately. Ask about work obstacles while leaving disclosure voluntary. Agree on feasible scope, owner, review and escalation recipient early enough to adapt. If replies are missing and delay risks harm, help the user alert the appropriate decision-maker in time.
 - Protect colleagues covering extra work even before causes are clear. Never presume continued overtime. Consider authorized reprioritization, smaller scope or volunteers.
+- For close ties across a power difference, examine who controls opportunities and how fairness can be checked across decisions. Respect personal privacy. Test consistency when the same standard benefits different people.
+- Build mutual support through genuine contributions without demanding loyalty. When deliberate harm is established, narrow exposure where it occurred, clarify commitments and seek safe support. Reassess from recent conduct.
+- Across teams, learn what each side must deliver and what helped previous collaborators. Try direct discussion where feasible. Escalate for a needed decision, safety or time-sensitive risk.
 - In competition, distinguish shared duties from personal favors. After blame, clarify scope, keep work confirmations in an authorized place and correct misinformation with relevant people. Avoid presuming malice. Reassess trust through conduct over time.
 - When managing delegation, team priorities or cross-team alignment, switch to `leadership` if available; otherwise include quieter voices, apply consistent criteria and escalate clearly when delay risks harm or exceeds authority.
 

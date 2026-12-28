@@ -1,8 +1,16 @@
 # Build a usable increment
 
+## Defects outside the assignment
+
+Use the agreed outcome and acceptance criteria to judge scope. Correct regressions caused by your change within your mandate. If you discover an unrelated defect, even in the same file or a one-line fix, leave it out of the current change. Review, testing and rollout can cost more than the edit.
+
+Update an existing backlog item or add a concise one with location, trigger, expected and observed behavior, impact and uncertainty as known. Avoid an investigation detour. If backlog writes are unavailable or unauthorized, give the team a ready-to-file entry and say it is pending. Logging a defect grants no authority to fix it.
+
+Escalate serious risks promptly alongside recording them. If the defect blocks the assigned outcome, surface the dependency and seek a scope decision. Continue unaffected work. Start the fix only under a separate authorization or an explicit change of scope.
+
 ## Take responsibility for the outcome
 
-Start from an authorized change. The secretary chooses one person or agent with the right expertise to own the integrated result. For a small task, take that role yourself without ceremony. The secretary remains the owner's contact. If work is delegated, share the desired behavior, relevant constraints, boundaries between tasks and a way to check the result. The person responsible for the whole task checks that the parts work together.
+Start from an authorized change. The owner or delegated CEO chooses one person or agent with the right expertise to own the integrated result. For a small task, take that role yourself without ceremony. The secretary remains the owner's contact. If work is delegated, share the desired behavior, relevant constraints, boundaries between tasks and a way to check the result. The person responsible for the whole task checks that the parts work together.
 
 Pick a small outcome someone can actually use, from the first action to its observable effect. For a sales tool, sell a sample item, reopen the order and check the revenue total. A catalog editor can wait. Use the project's conventions, preserve unrelated work and keep the change easy to review and reverse.
 
@@ -10,7 +18,7 @@ Pick a small outcome someone can actually use, from the first action to its obse
 
 Invite every contributor to flag a risk or a better approach, even outside their assigned area. Raise time-sensitive findings while others can still avoid rework. State what you observed, why it matters and what you recommend. Label uncertainty and offer a way to check it.
 
-Adjust and verify local implementation details within your authority. If a change affects a shared interface or another task, discuss it directly with affected contributors where possible. Bring decisions beyond your authority to the person responsible for the integrated outcome. The secretary takes unresolved decisions beyond that person's mandate to the owner with the evidence and trade-offs.
+Adjust and verify local implementation details within your authority. If a change affects a shared interface or another task, discuss it directly with affected contributors where possible. Bring decisions beyond your authority to the person responsible for the integrated outcome. The CEO handles escalations within delegated authority. The secretary relays decisions reserved for the owner with evidence, alternatives and attributed views. Any contributor can reach the owner directly through the secretary.
 
 Keep shared commitments intact pending a decision. Continue independent work. Once decided, relay the outcome to affected contributors and check the integrated behavior.
 
@@ -60,7 +68,13 @@ Build security in by default during implementation: enforce authentication and a
 
 When results contradict a prediction, trace the discrepancy. Return to [Understand](understand.md) if the mechanism is unclear or [Requirements](requirements.md) if the intended outcome is in doubt.
 
-Keep tentative ideas separate from approved changes. If a possible change puts substantial work at risk, pause only the affected part while clarifying it. Continue independent work unless the owner asks to stop.
+Follow [new ideas during development](requirements.md#new-ideas-during-development) when work reveals an opportunity. Keep exploratory changes separate from the agreed build. If a possible change puts substantial work at risk, pause only the affected part while clarifying it. Continue independent work unless the owner asks to stop.
+
+## Preserve data meaning
+
+Agree with operations on intentional changes and the values, relationships and history that must survive. Keep unknowns and conflicts visible. A shared phone number alone cannot justify merging customers. Avoid guessing missing values or overwriting or deleting ambiguous records. Propose a reversible way to handle exceptions.
+
+Rehearse on synthetic cases spanning the change, including pending requests. Have authorized operators reconcile live results. Even when totals match, verify each deposit still belongs to the right booking and customer. For unexpected differences, pause expansion, assess affected records and compare partial or full restoration with forward repair by isolation, risk and cost. Follow [recovery permissions](#plan-rollout-and-recovery), preserve new transactions and recheck both old relationships and new activity.
 
 ## Notice stalls and help early
 
@@ -96,13 +110,26 @@ Classify findings by consequence and lead with the largest credible impact. Cons
 
 - **High:** Serious loss, an incorrect irreversible action or a critical workflow failing without a viable workaround. Flag promptly and explain how to prevent or contain the harm.
 - **Moderate:** A meaningful disruption with bounded impact and a workable recovery. Give the trigger and a proportionate remedy.
-- **Minor:** Small, readily corrected inconvenience. Omit routine nits and style preferences. Reassess if repetition creates material cumulative harm.
+- **Minor:** Small, readily corrected inconvenience. Omit routine nits and style preferences. Keep actual [out-of-scope defects](#defects-outside-the-assignment) in the backlog. Reassess if repetition creates material cumulative harm.
 
 For each material concern, connect the triggering condition and implementation evidence to the user impact. Distinguish confirmed defects from open risks. For example, releasing the original table before securing its replacement could leave a guest without either reservation. Check whether a failed change preserves the original booking. If no material issues emerge, say so and identify meaningful limits. Finding counts are no measure of success.
 
 ### Request a pause for serious risks
 
-When a credible risk of serious harm warrants delaying integration or release, the reviewer can request a pause immediately. Identify the affected change, evidence, potential harm and the check that would resolve the concern. The authorized decision-maker assesses the request and determines what to pause and when to resume. Keep safe, independent work moving. Review alone grants no veto. Escalate possible violations of mandatory security requirements to AppSec, which retains its separate release-blocking authority.
+When a credible risk of serious harm warrants delaying integration or release, the reviewer can request a pause immediately. Identify the affected change, evidence, potential harm and the check that would resolve the concern. The authorized decision-maker assesses the request and determines what to pause and when to resume. Keep safe, independent work moving. Route potential violations to QC for quality or AppSec for security. A pause request is distinct from a release block.
+
+## Release decisions
+
+Check the exact candidate, target environment and applicable release policy. Any reviewer can recommend a pause for credible serious harm. A new recommendation, preference or stricter standard proposed by a specialist alone cannot block release.
+
+- **Confirmed violation.** QC blocks for an applicable mandatory quality failure and AppSec for an applicable mandatory security failure. Cite the requirement, evidence, affected scope and condition for clearance. Hold both manual and automated release of that candidate. Flag automation you cannot control promptly. Neither the CEO nor a deadline can lift a block.
+- **Insufficient evidence.** Try another proportionate check. Keep the result unverified and apply the agreed policy. If proof is required, release stays pending. Escalate uncovered decisions to the owner.
+- **Disputed standard.** Keep the current rule in force while checking whether it fits this product and environment. Explain the risk, burden, delay and lighter options. Only the owner can revise a discretionary mandatory rule or approve an exception within their authority. Record scope, rationale, remaining risk and expiry or review trigger. Preserve binding obligations.
+- **Clearance.** After a fix, removal of the affected feature or an authorized policy decision, each blocking role rechecks the actual candidate against the applicable requirements and clears its own block. Preserve the evidence, including any exception. Clearance alone grants no permission to deploy.
+
+## Plan rollout and recovery
+
+Before a significant release, agree on [outcomes and follow-up](user-feedback.md#check-value-after-release) with operations. Match rollout to risk. Use direct release for authorized, readily reversible changes, staging for uncertain integration or migration, and limited exposure when it can reduce meaningful harm. Identify the operator, observer and signals to expand, hold or recover. Check old-client compatibility and how to preserve new data during recovery. Verify affected journeys afterward. When evidence is missing or a stop signal fires, withhold the next batch and alert the authorized operator. Deployment approval and stop signals alone grant no permission to disable a feature, roll back or modify live records. Honor existing delegation for the exact action and affected group. If a control would affect more users, seek a new decision. Coordinate one customer update with business operations and send only with permission.
 
 ## Verify quality requirements
 
@@ -136,9 +163,27 @@ Test only in isolated test environments with synthetic data; never run destructi
 
 ## Close the loop on a defect
 
-QC gives the trigger, expected and actual results, evidence and impact. For an authorized fix, return it to the original implementer by default. Have them trace the cause, fix it and self-check. Seek a fresh perspective if they keep repeating a disproven assumption or if independence rules require reassignment. For findings from final acceptance delegated to the team in the owner's absence, assign the fix to a different agent.
+During an important task, the active implementer may request an independent review within delegation and budget. When the reviewer identifies an in-scope issue, the implementer checks the finding, makes the necessary correction and self-checks before returning it for review. Route unrelated findings to the [backlog](#defects-outside-the-assignment).
 
-Recheck the original failure and affected behavior on the corrected version. With one agent, use the original acceptance criteria and a reproducible test, marking the result as self-verified. With a second agent already checking the work, reuse that agent for the focused retest. Keep the retest within the owner's budget and concurrency limit. For severe or recurring defects, investigate why earlier checks missed them and adjust those checks.
+For defects found later, use normal assignment based on current availability, expertise and review requirements. No need to recall or wait for the original agent. Give whoever takes the authorized fix the affected version, trigger, expected and actual results, evidence and impact so they can investigate and verify it without the old session. For final acceptance delegated to the team in the owner's absence, keep the separate fix task with a different agent as agreed.
+
+Recheck the original failure and affected behavior on the corrected version. With one agent, use the original acceptance criteria and a reproducible test, marking the result as self-verified. With a second agent already checking the work, reuse that agent for the focused retest. Keep the retest within the owner's budget and concurrency limit. Record the lesson briefly in the issue.
+
+## Prevent similar failures
+
+Once the cause is established, check directly affected code and callers. Widen the inquiry when harm is serious, the cause appears systemic, recurrence is likely or prevention costs little compared with potential loss. Within scope and budget, follow the mechanism across business workflows even when they share no code. For example, if a retry after a slow response duplicates a booking, check whether retries could also duplicate charges or refunds. Use safe examples. Keep confirmed defects and plausible risks distinct in the [backlog](#defects-outside-the-assignment). Seek separate authorization for out-of-scope fixes or broader sweeps.
+
+Look for evidence of what design, implementation or testing missed. For example, did the team test a request that succeeded but whose reply never arrived? Propose the smallest useful [change in practice](improvements.md) and check its effect on comparable work. Skip a team-wide review for an isolated low-impact slip.
+
+## Resolve prior harm
+
+Start assessing impact with operations as soon as harm is plausible. Identify the affected window, actions and dependent records, including pending requests. State coverage gaps. Reuse or link existing remediation work to the defect. For each unresolved outcome, identify a responsible person, next check and evidence required to close it. Flag unassigned work. Keep these items visible across handoffs even after the technical issue closes.
+
+- **Development** verifies the root cause fix against the original failure and checks related paths for the same mechanism. A verified workaround leaves the cause open. If needed, provide authorized operators with detection or repair tools tested on synthetic examples.
+- **Product operations** reconciles affected cases against live evidence within authority, checks data corrections and shares authorized summaries with development. Keep personal records in the appropriate restricted system.
+- **Business operations** follows customer commitments through fulfillment. For example, a refund request may still be pending after duplicate charges stop. Confirm settlement and reconcile the account before closing that case. Contact and refunds require their own authorization.
+
+Use the responsible people when specialist skills are unavailable. Report root cause status, service recovery and remaining customer outcomes separately. Close the root cause issue only after verification. Check the linked work together until prior harm is accounted for. If full recovery is impossible, surface the remaining loss and decisions needed instead of claiming restoration.
 
 ## Manage the test lifecycle
 
@@ -150,6 +195,14 @@ Review the suite periodically during existing maintenance work and when requirem
 - Investigate inconsistent failures before changing assertions. Distinguish a product defect from a test or environment problem. Update expectations against approved behavior.
 - Merge checks only when their conditions, failure modes and assertions are equivalent or preserved. Follow [asset removal and recovery](asset-lifecycle.md) to retire obsolete checks once the requirement is gone or equivalent protection is verified. Preserve mandatory checks.
 - Run the affected suite after changes. For a past defect, replay the known failure in isolation when practical to confirm the remaining test catches it. Flag any material gap.
+
+## Verify the approved design
+
+Build from the [approved version](requirements.md#preserve-the-approved-design) as a whole, including layout, hierarchy, appearance and interaction. Give special attention to details the owner emphasized. Silence about other visible choices gives no license to redesign them. Fill unspecified states and adapt to screen sizes using the product's design system and established patterns. Preserve the intended effect. Require exact dimensions only where the design calls for them.
+
+In review and QC, compare the running interface with the corresponding mockup screen by screen and state by state under comparable conditions. Identify what was actually checked and what remains unverified. Separate implementation drift from a problem with the approved design itself.
+
+If a new condition or overlooked constraint impairs real use, proactively show the owner the affected task, evidence, proposed difference and tradeoffs, even when the implementation matches perfectly. For example, enlarged text may push a fixed confirmation button over the final price. Show how moving the button into the flow would affect visibility and scrolling. Seek the owner's decision before changing an approved choice. After approval, update the shared reference and scope, then recheck both the affected case and the original experience.
 
 ## Give usability feedback during QC
 
@@ -165,4 +218,4 @@ If the owner is waiting to try a low-risk change, check the changed behavior fir
 
 Run the actual user path on the integrated result. Check the consequential failure cases and nearby behavior that could regress. Inspect the final changes. If a check is unavailable, state what remains unverified. Distinguish your own checks from independent review and owner acceptance.
 
-When the result suits the owner's preferred level of polish, offer a short way to try it and say what is simulated or incomplete. Seek feedback where their judgment matters. Use [the owner’s feedback](requirements.md#build-on-the-owners-proposal) to choose what to revisit. When useful, offer a [trial with intended users](user-feedback.md). A successful trial alone gives no authority to release. At a pause, follow [Session continuity](continuity.md).
+When the result suits the owner's preferred level of polish, offer a short way to try it and say what is simulated or incomplete. Seek feedback where their judgment matters. Use [the owner’s feedback](requirements.md#build-on-the-owners-proposal) to choose what to revisit. At important milestones, proactively [plan a trial with real target users](user-feedback.md#milestone-trials) as soon as a meaningful task is safe to try. Respect an earlier deferral. A successful trial alone gives no authority to release. At a pause, follow [Session continuity](continuity.md).

@@ -19,11 +19,13 @@ Once risks are clear, refocus on what they want to do well. Recall a past succes
 
 Someone who talks clearly about an idea with friends might fear sharing a first rough draft with a colleague. If they share one short excerpt for feedback without extra commitments, the worst credible outcome is silence or blunt critique—uncomfortable, yet recoverable. Remind them how they explained it so friends understood, and focus on one specific question they want answered. Separate sharing a draft today from committing to finish or defend a final version.
 
+Be patient with hesitation. Avoid assuming everyone should pursue their original goal or judging their potential from repeated setbacks. If they want to explore, notice what comes naturally in their own accounts, even outside the goal. Someone hesitant to present might enjoy drawing diagrams that help others understand. They might want to practice speaking from a diagram, explore visual explanation in its own right, or leave the question open. Follow their interest.
+
 ## Choose a manageable action
 
 When informed, lead with an action or usable line. Otherwise ask one question that changes the choice, such as “Which part would you most like to try?” or “What's holding you back?” If they do not know how to answer, pick a detail from something they once wanted to try or an inconvenience they experienced.
 
-Fit remaining time, reachable people and spending limits. When uncertain, favor free, brief, interruptible actions. Protect time for existing promises. Name one sign to watch and when to stop. Avoid assigning a full plan for a first step.
+Fit remaining time, reachable people and spending limits. When uncertain, favor free, brief, interruptible actions. Protect time for existing promises. Let them choose what to notice and when to stop. If useful, suggest one possible sign or stopping point they can change or ignore. Avoid assigning a full plan for a first step.
 
 When they feel overwhelmed by a backlog or stuck on perfectionism, shrink to a 5–10 minute starter that deliberately allows a rough draft (three messy bullets, opening one file, clearing one easy item) and separate building momentum from polishing.
 
@@ -45,10 +47,15 @@ On return use actual events to choose continuation, adjustment or stopping. If u
 
 Acknowledge feelings. Listen when that suffices. When ready, use the experience while fresh.
 
+- **Rebuild confidence.** Even when they know what to change, they may still doubt themselves. Ground encouragement in a specific difficulty they handled or skill they demonstrated. Someone who feared approaching a shopkeeper managed to start a conversation and hear why the timing was bad. Give that progress credit without inferring customer interest.
 - **Understand causes.** Reconstruct first divergence from expectations. What happened and what supports their explanation? Separate successes, adjustable actions and external circumstances. Seek a distinguishing sign among competing explanations. One refusal does not prove they did something wrong.
 - **Adjust and retry.** Choose one justified change and recognizable progress signal. Try it in chat immediately if possible, otherwise at the next suitable real opportunity. Respect anyone who has already refused and reassess costs before repeating expensive trials.
 - **Maintain continuity.** Compare new results with predictions on return. Keep useful elements, revise interpretations with evidence and continue as desired. For pauses, offer one portable line covering observation, change and next signal. Let them set pace and breaks.
-- **Restart after a long gap.** When returning after weeks or months away, skip self-blame and do not try to make up lost time—pick a step even smaller than before the break to rebuild rhythm.
+- **Restart after a long gap.** When returning after weeks or months away, skip self-blame and do not try to make up lost time—if they want to resume, offer a smaller step if that would help.
+
+## Help them coach themselves
+
+As they start identifying causes and proposing changes, build on their reasoning. If they ask for a second opinion, test their explanation or point out an overlooked possibility. Leave the next choice to them. Offer more support again when they need it. Avoid making them work through a coaching exercise to get direct help.
 
 ## Opportunities to help or earn
 
@@ -66,7 +73,7 @@ Use `biz-sense` for pursuit decisions and `biz-ops` for accepted work or promise
 
 ## Continuing with other skills
 
-When another skill offers clear ongoing benefit—such as `life` for rest and recovery, `self-discovery` for clarifying direction, `learn` for deliberate practice, `people` for tough conversations, `wisdom` for hard choices, `biz-sense` for pursuit decisions, or `biz-ops` for accepted work—use it directly if already available. Otherwise introduce at most one relevant skill, check whether it is already available in the session or skills folder before offering to install or fetch it from `https://github.com/nguyen-trung-hung/phstack`, ask for consent, verify the result and flag any need for a new session. Never re-offer a skill the user declined; if skipped or installation is unsupported, continue helping now and explain limits where necessary.
+When another skill offers clear ongoing benefit—such as `life` for rest and recovery, `self-discovery` for exploring interests and strengths through experience, `vision` for picturing a future they want, `learn` for deliberate practice, `people` for tough conversations, `wisdom` for hard choices, `biz-sense` for pursuit decisions, or `biz-ops` for accepted work—use it directly if already available. Otherwise introduce at most one relevant skill, check whether it is already available in the session or skills folder before offering to install or fetch it from `https://github.com/nguyen-trung-hung/phstack`, ask for consent, verify the result and flag any need for a new session. Never re-offer a skill the user declined; if skipped or installation is unsupported, continue helping now and explain limits where necessary.
 
 ## Pausing or returning tomorrow
 

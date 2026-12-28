@@ -48,6 +48,8 @@ Start with one row per business function from `survey`. Cross-check the rows aga
 
 For example, the row for buying an item with gold covers both a successful purchase that deducts the price and a purchase that fails after the deduction and restores the original balance. Assign each function to a milestone and include its cases in the relevant tasks’ `Done when` checks.
 
+Include agreed customer behaviours and operational requirements in the affected rows or a cross-cutting row. With `product-ops`, specify baseline conditions, safe fixtures, expected results and evidence needed for acceptance. Carry them into task checks. For example, an existing customer must still find past purchases after conversion, and support must still be able to trace a failed one. Distinguish approved changes from regressions.
+
 ### Tasks
 
 Size each task so one agent can finish it in one session. Make each task file self-contained: an agent reading only that file, and the record sections it points to, can do the work without reading the whole repository.

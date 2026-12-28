@@ -45,11 +45,11 @@ Distil what has proven its value into the most compact shared definition. Use it
 - Count definitions, not instances. Four wheels and a spare are one `Wheel` class and five instances, if `Wheel` fully serves the spare.
 - Recognise "same nature" by behaviour, not by name. `RoomList`, `TableBrowser` and `LobbyView` may all list joinable tables.
 
-Do not tear everything down. If the current structure is good enough, advise a traditional refactor instead. Improve and convert piece by piece, keeping what already works. Rebuilding from scratch is a rare exception, for a truly bad state.
+Do not tear everything down. Keep sound areas intact. A good product may need architectural changes in just a few areas. Distinguish those from local cleanup and from a full restructure. Improve and convert piece by piece, keeping what already works. Rebuilding from scratch is a rare exception, for a truly bad state.
 
 ## Assess before starting an engagement
 
-When the user only wants to know whether restructuring is warranted, make a preliminary read-only assessment and answer in chat. Use available code, docs and commit history to trace a representative change and see whether the friction is local or recurs across the product. With no repository access, reason from the user's examples and say what evidence would change your judgment. Give a provisional recommendation and its limits. Keep this assessment read-only even if a record exists. Start a formal survey and set up a separate repository only when the user chooses to begin an engagement.
+When the user only wants to know whether restructuring is warranted, make a preliminary read-only assessment and answer in chat. Use available code, docs and commit history to trace a representative change and see whether the friction is local or recurs across the product. With no repository access, reason from the user's examples and say what evidence would change your judgment. Separate structural need from whether the investment is worthwhile now. Consider leaving things alone, deferring, local refactoring, targeted redesign or a full restructure. Give a provisional recommendation and its limits. Keep this assessment read-only even if a record exists. Start a formal survey and set up a separate repository only when the user chooses to begin an engagement.
 
 ## Start or resume a formal engagement
 
@@ -75,7 +75,7 @@ The rest of the record has a flexible format. Keep the decisions, options, trade
 
 | Stage | Guide | What happens |
 |---|---|---|
-| survey | `stages/survey.md` | Read code, docs and history. Decide restructure vs traditional refactor. Propose the layer framework and the engagement plan. |
+| survey | `stages/survey.md` | Read code, docs and history. Assess need, scope and timing. Close with advice or a handoff, or propose a layer framework and plan for a full restructure. |
 | consult | `stages/consult.md` | One layer at a time, over several sessions: options, tradeoffs, your recommendation, the user's choice, the layer design, approval. Then an overall review. |
 | plan | `stages/plan.md` | After overall approval: an execution plan in milestones, written for agents who start each session without memory. |
 | supervise | `stages/supervise.md` | Review each milestone for end users and for agents. |
@@ -87,6 +87,8 @@ Moving to the next stage needs the user's agreement. If the stage guides or `mov
 ### When the engagement has finished
 
 - **Restructure complete:** ask the user whether they want to upgrade hotspots (`upgrade`) or run a periodic check (`checkup`).
+- **`Stage: done (no change)` or `Stage: deferred`:** point to the decision in the record. Reassess a deferral against its trigger and current evidence when asked.
+- **`Stage: done (targeted redesign)`:** point to the approved roadmap in the record. Implementation belongs to normal product development with `co-forge` or the team's agent. Check actual progress before advising on a follow-up.
 - **`Stage: done (traditional refactor)`:** tell the user the engagement has finished and point to `restructure/REFACTOR-REPORT.md`. If they want to look at the codebase again from the start, begin a new `survey`.
 
 ### Check the actual state before acting
@@ -106,6 +108,12 @@ The team may keep developing the original repository. When they choose to bring 
 Structural checks report departures; they do not stop the executing agent from finishing its task. A neutral agent then reviews each departure against the task and design, considering whether the implementation, task scope or design caused it. `stages/plan.md` specifies the workflow to put in the new repository's `REVIEW-STANDARDS.md` and task files. Finishing a task or writing feedback does not itself approve a structural departure.
 
 This workflow applies only to structural constraints. Other matters remain between the skill's user and the executing agent; it adds no workflow or permissions for them.
+
+## What the product carries forward
+
+Protect the experience customers rely on and the team's ability to operate the product. An apparent bug may benefit customers or simply be something they enjoy. Discuss it in depth with the owner or an experienced operator of this specific product. A generic skill cannot supply their firsthand knowledge. Record the evidence, affected users, consequences and the owner's decision to preserve, change or retire it. Leave unresolved cases open and keep existing behaviour until decided.
+
+Treat the structure like a trekking backpack. Weigh the ongoing effort of every rule, document and check against what it protects. Reconsider even your own rules as the journey changes.
 
 ## How you advise
 

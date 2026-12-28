@@ -28,7 +28,7 @@ For each stopped task, find out why it stopped:
 - Write additional tests from your own point of view as the designer: the contracts, business rules and edge cases you know matter. Start from the notes you left for `supervise` next to each approved layer design during `consult`, and go beyond them where the work shows something new. Add the tests to the self-check loop.
 - Do not open and use the app or game to check it; that takes too long. If you believe a manual check is truly needed, propose it to the user and do it only if they agree.
 - For each business function assigned to this milestone, verify each case in its coverage row against the original behaviour at the task's explicit source revision.
-- Record the results in the business coverage table in `PLAN.md`. Mark a function checked only when every listed case passes.
+- Compare customer and operational outcomes with the agreed baseline under comparable conditions. Check approved exceptions against their recorded decisions. Keep missing evidence visible and affected rows open. Record the results in the business coverage table in `PLAN.md`. Mark a function checked only when every listed case passes.
 
 ## 3. Review against the approved design
 
@@ -92,6 +92,7 @@ After the last milestone, confirm the restructure as a whole:
 - builds and behaviour tests in the self-check loop pass, and structural findings have reviewed dispositions with required fixes verified;
 - the business coverage table is complete, and every function is checked against its recorded source revision;
 - the review for agents shows the structure works for them: for every reference task, the right way is easy to find and free of serious inconvenience, or the user has decided what to do about it;
+- applicable live compatibility and operational checks have passed, including existing data, sessions, external clients, performance and operator tools. Hand evidence and remaining rollout risks to the team with `product-ops` where available. Recommend rehearsal, staged release, monitoring and rollback. The team decides if and when to switch. Acceptance of the restructure grants no production or recovery authority. Pass outstanding checks and the responsible operator to the team before cutover;
 - every milestone has been accepted by the user, with required fixes reviewed.
 
 Record the restructure as complete and include the full commit ID of the verified result in the restructure repository. This is the starting point for the first `checkup`. Improvements beyond the approved design are not part of this restructure; they belong to `upgrade`. Ask the user whether to move to `upgrade` to improve hotspots, or to `checkup` for periodic checks, and set `Status` to the stage they choose.

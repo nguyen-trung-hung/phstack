@@ -57,6 +57,7 @@ When the user chooses, record the choice and the reasons. If you believe the cho
 
 Then think the design through and present it for this layer only:
 
+- customer and operational commitments from survey for this layer, including valued quirks, compatibility and measurable limits where relevant. Review changes with `product-ops` and carry unresolved decisions forward explicitly;
 - the target structure: components kept, merged, split, added or removed;
 - for each component: its responsibility, its contract, and the conventions it follows;
 - names taken from the glossary. Where a name in the code differs from the team's term, or one word carries two meanings, the design renames it;
@@ -130,7 +131,8 @@ After the last layer, review the whole design before asking for overall approval
 - each reference task walked from start to end through all the approved layers, not layer by layer: where an agent goes, what it changes, and whether what it changes together sits together, within one zone. A walk cut by layers can make every piece look fine while the whole task is awkward. Walk it on the whole folder tree, so the user can see which folders each task enters and what it copies;
 - that every capability that must be preserved is still covered;
 - dependencies the design introduces;
-- the effect on the product as a whole.
+- the effect on the product as a whole, including work to read, maintain, test and review the proposed structure. Walk a common change through all of it. Simplify duplicate steps or automate routine work while preserving the protection;
+- whether the expected gains still justify that effort and each customer or operational commitment has an agreed outcome and a way to verify it. Resolve open behaviour decisions before approval.
 
 If the user has agreed to the future agent's voice, let it read the whole design and walk every reference task from start to end on the whole folder tree before you present.
 

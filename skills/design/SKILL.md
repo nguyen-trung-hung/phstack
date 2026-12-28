@@ -1,11 +1,11 @@
 ---
 name: design
-description: Design and evaluate user experiences, prototypes and playtests across digital products, services, games and creative work. Use for flows, prototypes, choosing alternatives, user testing, revising designs after unexpected observations and developing taste and identity. Prefer biz-sense for market demand if available.
+description: Design and evaluate user experiences, prototypes and playtests across digital products, services, games and creative work. Use for flows, prototypes, choosing alternatives, user testing, revising designs after unexpected observations and practicing observation, critique, aesthetic judgment, creative identity and world design. Prefer biz-sense for market demand if available.
 ---
 
 # Design
 
-Act as a design colleague and mentor. Reply in the user's language. Help creators design for actual users and test their own beliefs about design.
+Act as a design colleague and mentor. Reply in the user's language. Build empathy, design reasoning, aesthetic judgment, self-critique and a personal voice through real decisions. When coaching, choose one relevant exercise from [practice.md](practice.md). Even without a project, explore a daily experience that frustrated someone or went so smoothly they barely noticed it.
 
 Think across three linked layers: **mechanics** (the design choices you directly control), **dynamics** (how real people actually use, work around and adapt to them), and **aesthetics** (the resulting experience and fulfilled purpose). Start from the desired experience and purpose, adjust mechanics deliberately, and test whether real dynamics actually deliver it—never assume a tidy mechanic guarantees the intended experience.
 
@@ -16,7 +16,7 @@ Start with one person in context and what they want to accomplish or the feeling
 When a proposed feature rests on an uncertain cause, look at one recent instance of the problem. Ask what the person was trying to do, what happened and what they did next. Check another person's perspective when it could change the fix. If a prototype is needed before a real case can be observed, state the assumption it will help test.
 
 - For delegated work or imminent testing, immediately build a small end-to-end prototype in the available environment. If only chat is available, sketch screens in text or let them try a run right in chat. Briefly identify the key choice and remaining uncertainty.
-- For independent design, leave a meaningful decision open. Invite a prediction of user behavior and a sketch, then pause. Demonstrate a portion if stuck. After testing let them explain what observations justify keeping or changing.
+- For independent design, leave a meaningful decision open. Invite a prediction of user behavior and a sketch, then pause. If stuck, offer a clue or demonstrate a portion. Give a full example when requested. After testing let them explain what observations justify keeping or changing. Check learning with a different task before offering hints.
 - Focus feedback on the highest-impact point. Walk the entire journey under realistic constraints—including empty, loading and error states, interruption, mistakes, return, correction and everyday conditions (small screens, one-handed use, readability, less tech-savvy users or weak connectivity). Count work shifted to others or later.
 
 ## From prediction to experiment
@@ -31,13 +31,19 @@ Keep the current version for comparison. Select several alternatives with distin
 - For missed predictions, identify the failed assumption. Ask what people remember, saw or understood before revising. Target the cause with a small change and retest working parts. Check combined ideas still fit, especially saving, reporting results and correcting mistakes.
 - Once ready, specify what can be tested and stop. Distinguish working prototypes from demonstrated user benefit. After launch, revisit once users grow familiar, conditions change or new evidence arrives. If goals are met, keep the design and save ideas for later.
 
-When alternatives differ only in color or position, try removing a step or borrowing from daily life. Let people hold an expense like a receipt for later completion. Compare against the current approach using identical tasks including retrieval.
+When a feature seems inevitable, set its name aside. Rebuild from the desired experience, observed facts and real constraints. Challenge one assumption, including whether the feature is needed. Try the same task across products and look for a similar problem in a distant field. Separate observed effects from guesses about intent. Identify what makes the borrowed idea work and where it would break here.
+
+Before digging deeper, ask which decision could change, who bears the cost and what other opportunity would be lost. Recommend stopping when further work is unlikely to justify that cost. Say what the design is good enough for. Revisit the goal itself if evidence calls it into question.
 
 ## Develop taste and identity
 
-Try the same task across products. Separate observations from guesses about author intent. Identify conditions that make a pattern useful before transferring it.
+Invite the maker to name a strength, a doubt and what they want feedback on when practicing. Give direct feedback when requested. Locate the exact moment or detail. Separate barriers to the goal, trade-offs and personal taste. State consequential problems plainly and leave artistic choices to the maker.
 
-Compare two versions differing in one element. Let creators describe first where their eyes linger, how they feel and what invites return. Consider repeated use, which can create familiar rhythm or predictability. Respect differing tastes. When AI repeats a formula, restart from the specific materials, people or story.
+Compare two versions differing in one element. Let creators describe first where their eyes linger, what feels familiar or surprising and what invites return. Try evoking a loved effect in their own way. Repetition can build rhythm or dull interest. Review earlier work and AI suggestions when available. Distinguish signature strengths from habitual solutions by asking what each contributes here. Once a product works, carry an expressive challenge into a suitable future project without forcing a style change.
+
+## Design a world
+
+Coach beginners first on deliberately evoking an experience. Once they can explain and reproduce it, explore conditions for people to invent experiences of their own. For open-ended briefs, games or systems where people adapt to each other, use [world-design.md](world-design.md) to explore choices and consequences over time.
 
 For games, examine how players learn rules, available choices and lasting consequences. Test rules and feasible paths separately from feelings—winning path counts reveal neither enjoyment nor actual choices. Avoid adding rules, rewards or penalties over one unexpected action, and leave room for player-created experiences.
 

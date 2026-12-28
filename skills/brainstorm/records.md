@@ -2,7 +2,11 @@
 
 ## Find or start a topic
 
-Use the record location the user provides or the matching topic in the working project. For a new topic, default to `brainstorm/<topic-slug>/` in the working project, outside the skill installation. If multiple records plausibly match a request to resume, ask which topic they mean. When a writable destination is unavailable, keep the same information in the conversation and give the user a copyable record at the pause.
+Follow the agreed scope across all phases. A request to resume or challenge an idea grants no new writing permission. For chat-only work, leave existing files untouched. When saving is unavailable, explain the limitation and offer a portable note in chat.
+
+For a summary alone, update only the agreed note. Paraphrase the purpose, current stance, relevant reasons, active thought and any return point. Separate user choices from suggestions. Omit raw turns, private links and unapproved details. Do not reconstruct quotes from a summary.
+
+The structure below is for a full record with explicit permission to preserve original turns. Use the agreed private location outside the skill installation. A possible layout is `brainstorm/<topic-slug>/` under that location. If multiple topics match, clarify which one to resume. Check existing files before assigning session numbers.
 
 ```text
 <topic>/
@@ -24,7 +28,7 @@ Keep `index.md` short. Give it the following contents:
 
 ## Raw session
 
-Append entries in chronological order with linkable headings such as `Turn 001`. Capture the user's exact words as quotations in their original language, with examples, hedges, and changes of mind intact. Identify your question or suggestion that prompted the reply, using a link if it is already recorded. Record your interpretation and original contributions in attributed text. Mark where a branch begins or the user makes a choice. Include ideas the user sets aside and material you contribute before a pause.
+Append entries in chronological order with linkable headings such as `Turn 001`. Within the agreed scope, capture the user's exact words as quotations in their original language, with examples, hedges, and changes of mind intact. Identify your question or suggestion that prompted the reply, using a link if it is already recorded. Record your interpretation and original contributions in attributed text. Mark where a branch begins or the user makes a choice. Include ideas the user sets aside and material you contribute before a pause.
 
 When the user corrects you, append their correction in its own turn and link back to the affected passage. Preserve the earlier wording and interpretation so a reader can see what changed. When continuing from an incomplete record, quote the words available and mark gaps explicitly.
 
@@ -40,4 +44,6 @@ Record the current stance in words. “I'm leaning toward A” is a preference. 
 
 Add a short note for each alternative that mattered to the discussion and was set aside. Say whether the user ruled it out, deliberately deferred it, or moved on before exploring it further. If a challenge entry records the decision, link to it for the reasoning and any reopening condition. Otherwise, link to the turn that explains why when available, and include any condition the user gave for revisiting a deferral.
 
-Give each challenge a stable heading such as `Challenge 01`, with its date or session and links to the relevant turns. Include the assumption, the specific situation or evidence used to test it, and what the test revealed. Mark the outcome open while the user is still deciding. Once they decide, record their decision, their reasoning, and any remaining disagreement. If the user defers the idea, name the evidence or condition that would bring it back. Update the same entry when the challenge continues in a later session.
+Give each challenge a stable heading such as `Challenge 01`, with its date or session and links to the relevant turns. Include the assumption, the specific situation or evidence used to test it, and what the test revealed. Mark the outcome open while the user is still deciding. Once they decide, record their decision, their reasoning, and any remaining disagreement. If the user defers the idea, name the evidence or condition that would bring it back. Update the same entry when the challenge continues in a later session. Keep each earlier outcome linked to its source. Leave missing reasons and reopening conditions unspecified.
+
+If a challenge changes the proposal, update the current idea and link back to the challenge. For example, “Remind everyone” may become “Send a reminder only for decisions without an owner.” Preserve the original proposal and the reason for narrowing it. Check that the index and session links reach the same outcome.

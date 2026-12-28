@@ -27,6 +27,8 @@ Judge for yourself which parts matter most. Ask the user only about business mea
 
 While reading, keep a log of every place where you got lost: a task that needed many files to understand, a name that pointed the wrong way, a guess you had to take back. This log is evidence for later proposals.
 
+With `product-ops` where available, identify what existing customers and operators depend on. Look for old data and history, active sessions, older clients and integrations, performance under real workloads, monitoring, support and recovery tools. Use redacted operational evidence and firsthand accounts to find unexpected uses, following the decision rule in `SKILL.md`. Record the relevant baseline, conditions, evidence gaps and agreed expectations.
+
 ## 3. Note candidate moves
 
 Read `moves.md` and note candidate moves as you see them, with where they are in the code. They are leads at this stage. Full options and tradeoffs come later, layer by layer, in `consult`.
@@ -46,16 +48,22 @@ Ask one question at a time and wait for the answer before the next. Do not hand 
 
 Continue until the points you were unsure of are settled, or the user says it is enough.
 
-## 5. Recommend restructure or traditional refactor
+## 5. Recommend scope and timing
 
-Using what you have read, judge whether the current structure is good enough. Present your judgement to the user with reasons drawn from the survey.
+First explain where the structure helps or hurts. Then compare acting now with leaving it alone. Consider remaining product life, upcoming changes, recurring effort and failures, conversion and parallel upkeep, ongoing overhead, risk and work displaced. Draw on `vision`, `biz-sense` and `product-ops` where useful. Check business cash commitments with `biz-ops` or the responsible person. If the owner is considering personal funding, use `finance` privately and carry only authorized business figures into the record. For each expected gain, record the evidence today, assumptions, and what real work would later confirm or contradict it. Avoid invented estimates.
 
-- **Good enough:** recommend a traditional refactor. If the user agrees, write the refactor report described below. The engagement ends there.
-- **Needs restructuring:** say what makes it so, and continue with step 6. If real infrastructure constraints (such as a tightly coupled monorepo, complex CI/CD or continuous daily shipping) make a separate restructure repository impractical, state that tradeoff plainly so the user can choose an incremental in-place strangler path (via a traditional refactor with strict zone boundaries and `co-forge`) instead of forcing a separate repository.
+Recommend a path with tradeoffs. Encourage a second opinion before a major commitment. Record the user's choice and reasons.
 
-This is the largest and least reversible decision of the engagement. Encourage the user to get a second opinion before deciding, as described in `SKILL.md`.
+- **Keep or defer.** Set `Stage: done (no change)` or `Stage: deferred`. For deferral, agree what would justify revisiting and record it in `Next step`.
+- **Traditional refactor.** Local cleanup suffices within the current architecture. Use the report below.
+- **Targeted redesign.** A few areas need different responsibilities or boundaries, even in an otherwise healthy product. This can also be a practical first step when parallel repositories would cost too much. State any wider need that remains.
+- **Full restructure.** Only this path continues to steps 6 and 7 and later migration stages in the separate repository.
 
-The user decides. Record the decision and the reasons.
+### Targeted redesign handoff
+
+Stay in survey while preparing a scoped roadmap in `RECORD.md`. Read the affected components and their interactions with neighbours. Show alternatives, tradeoffs and your recommendation. After the user chooses a direction, describe the target responsibilities, interfaces, areas left intact and ordered increments. For each increment give the original source revision and paths, dependencies, coexistence with old code, customer and operational checks, rollback and when old paths may be retired with approval. Identify the first useful change and when to stop or reassess.
+
+When resuming, use Status to distinguish a chosen direction from a pending roadmap approval. Get the user's approval of the roadmap separately. Set `Stage: done (targeted redesign)` and point the user to the roadmap for `co-forge` or their own agent to implement in the existing product repository. Restructure leaves that repository untouched. Roadmap approval alone grants no code changes.
 
 ### Refactor report
 
@@ -97,7 +105,7 @@ Do the reading and research before each session, so the user's time goes only to
 
 ## Write to the record
 
-By the end of this stage, the record holds:
+For every path, keep the findings, investment reasoning, baseline and decision in the record. For a full restructure include:
 
 - the original repository path and baseline commit ID;
 - a summary of the product: purpose, users, business functions, current structure;
@@ -106,10 +114,10 @@ By the end of this stage, the record holds:
 - history signals and the product's direction;
 - the reference tasks, each with the commits it was drawn from and how it is done today;
 - candidate moves with their locations;
-- the restructure or traditional refactor decision, with reasons;
+- the full restructure decision, with reasons;
 - the agreed layer framework, with its sources and adjustments;
 - the agreed engagement plan.
 
 ## Done when
 
-The user has agreed the layer framework and the engagement plan. Ask the user to move to `consult`, then set `Status` to `Stage: consult`, with the first layer as `Current position`.
+For an early exit, stop at the status specified in step 5. For a full restructure, the user has agreed the layer framework and the engagement plan. Ask the user to move to `consult`, then set `Status` to `Stage: consult`, with the first layer as `Current position`.

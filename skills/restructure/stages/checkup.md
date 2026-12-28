@@ -38,7 +38,13 @@ Ask the user whether the direction of any layer has changed: a new market, a new
 
 Read the glossary entries added since the last checkup. Each word has one meaning, holds no code details, and does not clash with a word already used in the code for something else. Look also for names in the code that have drifted from the glossary.
 
-Also check the section "Working in this codebase" in the agent instructions file: it is still there, its list of zones matches the codebase, its commands still run, and the pointers to the glossary and to `FEEDBACK.md` are still in it. Check that `REVIEW-STANDARDS.md` still matches the record and the exception word, and remove notes whose mistake a guard higher on the ladder now prevents.
+Also check the section "Working in this codebase" in the agent instructions file: it is still there, its list of zones matches the codebase, its commands still run, and the pointers to the glossary and to `FEEDBACK.md` are still in it. Check that `REVIEW-STANDARDS.md` still matches the record and the exception word, and flag redundant notes for possible removal.
+
+## Revisit the investment and maintenance burden
+
+At each checkup, even without complaints, revisit the original reasons and expected gains in the record. Trace comparable real changes before and after using commits, reviews, feedback and owner experience. Look at rework, regressions, owner intervention and the whole effort including reading, documentation, checks and review. Account for changes in task mix, agents and product direction. Counts alone cannot establish success. If evidence is thin, say what remains unknown and what to observe next.
+
+Identify gains, new costs, mistaken advice and what you learned. Look for rules, documents and checks that duplicate work or have outlived their purpose. Consider the risk they still prevent even when rarely used. Propose simplifying, automating or retiring them with evidence and tradeoffs. Leave removal to approved tasks.
 
 ## 3. Propose adjustments
 
@@ -81,4 +87,4 @@ Give the user a short summary in the conversation: what the feedback and the dri
 
 ## Write to the record
 
-Once the drift review is complete, write `Reviewed through: <full commit ID>` in the checkup entry using the revision captured at the start. Record the date, what was found, the adjustments chosen and not chosen, and the reasons. Set `Status` to `Stage: checkup`, with `Last done` naming this checkup and `Next step` pointing to pending decisions, execution or verification work, as well as new feedback for the next checkup.
+Once the drift review is complete, write `Reviewed through: <full commit ID>` in the checkup entry using the revision captured at the start. Record the date, what was found, expectations versus actual outcomes and lessons for future advice, the adjustments chosen and not chosen, and the reasons. Set `Status` to `Stage: checkup`, with `Last done` naming this checkup and `Next step` pointing to pending decisions, execution or verification work, as well as new feedback for the next checkup.

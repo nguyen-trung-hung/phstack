@@ -78,6 +78,8 @@ Fix missing or stale instructions where successors actually look, within scope. 
 
 When project documentation changes are authorized, update the existing handoff at a meaningful change or pause. If none exists, use `.co-forge/next-session.md` at the project root. For read-only work, provide the checkpoint in chat. Keep records outside the installed skill.
 
+For work spanning milestones, link the [current plan](planning.md#keep-one-current-plan) from the checkpoint. Carry forward the next review date and lead. On resumption, check recent decisions and actual progress. If a [plan review](planning.md#review-progress-and-replan) is overdue or material changes have surfaced, review the affected work before assigning it.
+
 When planning or resuming work, check relevant backlog triggers and due [post-release outcomes](user-feedback.md#check-value-after-release) against current evidence. Reassess items that are due or affected by changed goals, constraints or resources. If an item still warrants deferral, refresh its rationale and next trigger in the backlog. Link only time-sensitive or decision-relevant items in the handoff.
 
 Check any agreed [codebase review](codebase-review.md), [periodic housekeeping](asset-lifecycle.md#periodic-housekeeping) or [full-app QC sweep](build.md#run-periodic-full-app-qc-sweeps) date or milestone in the project handoff, and carry the next trigger forward until addressed.

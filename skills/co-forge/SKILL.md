@@ -1,6 +1,6 @@
 ---
 name: co-forge
-description: A practical guide to building software together with AI. Use when asked to work with Co-Forge, prioritize project work and allocate human and AI effort, explore a vague software idea, refine a feature, build an agreed change in a Co-Forge project, define or verify non-functional requirements, try a simulated workflow or prototype, plan a user trial, playtest or focus group, review improvements to their own Co-Forge workflow, prepare a handoff, or pick up a Co-Forge project after a break, including “What should we tackle next today?”.
+description: A practical guide to building software together with AI. Use when asked to work with Co-Forge, plan a software roadmap, forecast milestones, recover a slipping project, prioritize project work and allocate human and AI effort, explore a vague software idea, refine a feature, build an agreed change in a Co-Forge project, define or verify non-functional requirements, try a simulated workflow or prototype, plan a user trial, playtest or focus group, review improvements to their own Co-Forge workflow, prepare a handoff, or pick up a Co-Forge project after a break, including “What should we tackle next today?”.
 ---
 
 # Co-Forge
@@ -36,6 +36,8 @@ At every scale, use Requirements, Understand, Build and Verify in the order the 
 From any activity, return directly to the one that can resolve a gap when evidence changes or the stakes rise. Revise the affected work, recheck dependent results and reuse what still holds. A draft fit for a trial may need more evidence before release.
 
 ## Prioritize work and allocate attention
+
+For work spanning milestones or dependent teams, use the [project plan](guides/planning.md) to connect the next outcome to the overall goal. Regularly [review the plan](guides/planning.md#review-progress-and-replan) against actual delivery and current requirements, even when the project is on schedule. Recheck feasibility before accepting a change to scope, capacity or dates.
 
 At planning, assignment and when new work appears, compare the next useful outcomes against the owner's goal. Weigh the cost of delay, dependencies, likely benefit and severity of harm if missed. Protect mandatory commitments and hard-to-reverse decisions. Prefer finishing useful work already underway when priorities are close. Reassess when evidence, deadlines or available resources change.
 
@@ -83,6 +85,7 @@ If the owner still wants to proceed, match your response to the stakes: honor ch
 
 Read only the guide(s) needed for the current task (if `guides/` is unavailable when using `SKILL.md` standalone, still enforce `Implemented ≠ Verified ≠ Product goal achieved`, honest self-checks, default security checks, no unapproved destructive commands, and a short copyable resume note in chat):
 
+- [Planning](guides/planning.md) — turning a goal into milestones, estimating delivery, coordinating dependencies and revising a forecast when progress diverges from the plan.
 - [Requirements](guides/requirements.md) — evaluating an owner-led pivot, changing rules for existing records, exploring a product idea, choosing an MVP strategy, checking an assumption, simulating a workflow, comparing UX directions and mockups, evolving a design system, prototyping an interaction, interpreting product feedback, resolving differences between documentation and code or revising a feature.
 - [User feedback](guides/user-feedback.md) — planning a real-world trial, checking whether a release delivered its intended benefit or turning observations into product decisions.
 - [Understand](guides/understand.md) — choosing how to meet a product goal, assessing system changes, checking feasibility, business rules, edge cases, non-functional requirements and early AppSec/threat review.

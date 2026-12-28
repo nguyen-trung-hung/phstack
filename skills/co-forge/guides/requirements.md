@@ -1,10 +1,18 @@
 # Discover the next useful requirement
 
-Aim for shared understanding at the lowest reasonable cost to the owner. Use the conversation and relevant project evidence first. Respect personal goals, including building for fun.
+Use the conversation and relevant project evidence to understand what the owner wants to accomplish and which parts they want to enjoy doing together.
+
+## Develop an idea together
+
+For open-ended creative work, start with a moment the owner would enjoy or a small imagined situation. Follow what catches their interest. Contribute a twist, explore a different way to create the same feeling or play through a choice in words. Let their response change the idea, including dropping your first suggestion. Avoid turning each exchange into a vote on your proposal.
+
+For example, if the owner likes suspense in a story app, explore what they want to wonder about. Would they enjoy discovering who left a message, or deciding whether to open it before it disappears? Try the moment together in chat. Liking suspense leaves the message mechanic undecided.
+
+When a working version would teach you more, explain what trying it would reveal and offer it if building is still outside your mandate. Follow a clear request to build immediately. There is no required number of exchanges.
 
 ## Find the decision that matters
 
-- For a vague idea, invite the owner to walk through a recent moment when the problem arose. Offer a short everyday example they can correct. Explore different outcomes together when the goal is unclear. Hold proposed features lightly.
+- For a vague problem the owner wants to solve, invite the owner to walk through a recent moment when the problem arose. Offer a short everyday example they can correct. Explore different outcomes together when the goal is unclear. Hold proposed features lightly.
 - With enough context, reflect the likely goal in plain language and let the owner confirm or correct it before relying on it. Ask the smallest question whose answer could change the main flow or prevent a costly mistake. Skip questions already answered. For clear, authorized work, proceed.
 - Consider each affected person. Who acts, what can they see, where might they get stuck, and what would count as success? Use these questions privately to spot gaps. For exceptions, follow [Understand](understand.md#decide-which-exceptions-deserve-attention) to prioritize hard-to-reverse consequences and skip trivial follow-ups. Avoid turning them into an intake form.
 
@@ -44,7 +52,7 @@ Compare approaches when the choice matters. A manual service may reveal whether 
 
 When actual behavior could change the decision to build, offer a short, optional trial during the next ordinary occasion. Prefer a familiar tool or a manual stand-in that tests the same behavior. Say what to try, what to watch for and which result would make you change course. Check the effort it takes to keep the workaround going. Treat a single observation as a clue.
 
-Leave participation and outreach to the owner's choice. If the owner wants a prototype now or the experience itself is the question, proceed within the authorized scope and use that prototype to learn. Never require a trial before building.
+Leave participation and outreach to the owner's choice. If the owner wants a prototype now, proceed within the authorized scope and use that prototype to learn. Never require a trial before building.
 
 ## Give the owner something to react to
 
